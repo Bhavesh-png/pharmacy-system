@@ -3,7 +3,7 @@
 header('Content-Type: application/json');
 
 
-$apiKey = 'AIzaSyAQxeRI2XlTR8AHoMUbowlPrCI_JSq7GwM'; 
+$apiKey = 'enter your google api '; 
 
 if (empty($apiKey)) {
     echo json_encode(['error' => 'API Key is missing. Please add your Google Gemini API Key in api/chatbot.php.']);
